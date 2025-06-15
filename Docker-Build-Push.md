@@ -25,13 +25,13 @@ See below for available configuration keys. Change `$TAG` at the end of the `use
 
 ## Inputs
 
-| name | default | description |
-| ---- | ------- | ----------- |
-| `image_name` | none | Name of the Docker image to build then push. |
-| `image_tag` | `latest` | Name of the tag you want to be added to the Docker image. |
-| `context` | `.` | The directory containing the build context to be copied by the Docker daemon. |
-| `dockerfile` | `Dockerfile` | The path to the Dockerfile file. By default, it should be located at the root of the repository. |
-| `docker_registry` | `ghcr.io` | The Docker container registry to use. Defaults to GitHub's registry. |
+| name | required | default | description |
+| ---- | -------- | ------- | ----------- |
+| `image_name` | true | none | Name of the Docker image to build then push. |
+| `image_tag` | false | `latest` | Name of the tag you want to be added to the Docker image. |
+| `context` | false | `.` | The directory containing the build context to be copied by the Docker daemon. |
+| `dockerfile` | false | `Dockerfile` | The path to the Dockerfile file. By default, it should be located at the root of the repository. |
+| `docker_registry` | false | `ghcr.io` | The Docker container registry to use. Defaults to GitHub's registry. |
 
 ### Secrets
 
