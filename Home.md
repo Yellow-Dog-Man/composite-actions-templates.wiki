@@ -7,7 +7,7 @@ List of currently available Action templates:
 
 | Name | Description |
 | ---- | ----------- |
-| [Docker build-push](docker-build-push.md) | Allows you to easily build a Docker container and push it to a registry (GHCR by default). |
+| [Docker build-push](Docker-Build-Push) | Allows you to easily build a Docker container and push it to a registry (GHCR by default). |
 
 ---
 
