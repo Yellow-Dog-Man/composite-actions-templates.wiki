@@ -9,6 +9,7 @@ List of currently available Action templates:
 | ---- | ----------- |
 | [Docker build-push](Docker-Build-Push) | Allows you to easily build a Docker container and push it to a registry (GHCR by default). |
 | [Generic .NET Build](Generic-Dotnet-Build) | Allows you to easily build a .NET solution, then have a resulting artifact uploaded to the GitHub artifact registry. |
+| [NuGet Build Push](NuGet-Build-Push) | Allows you to easily build then publish a NuGet package. |
 
 ---
 
