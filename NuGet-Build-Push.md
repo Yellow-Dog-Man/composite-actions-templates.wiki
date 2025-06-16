@@ -27,7 +27,7 @@ See below for available configuration keys. Change `$TAG` at the end of the `use
 | `dotnet_version` | false | `9.0.x` | The version of .NET to use. |
 | `dotnet_project` | true | none | The .NET project to build. |
 | `dotnet_build_path` | false | `**/bin/Release/*.nupkg` | Specifies a path where to find binaries. |
-| `nuget_registry_url` | false | `https://api.nuget.org/v3/index.json` | The NuGet registry URL |
+| `nuget_registry_url` | false | `https://nuget.pkg.github.com/Yellow-Dog-Man/index.json` | The NuGet registry URL |
 
 ### Secrets
 
