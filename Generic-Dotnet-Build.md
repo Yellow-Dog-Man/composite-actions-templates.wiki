@@ -13,7 +13,7 @@ on:
 
 jobs:
   call-build-and-push:
-    uses: Yellow-Dog-Man/composite-actions-templates/.github/workflows/generic-dotnet.yml@$TAG
+    uses: Yellow-Dog-Man/composite-actions-templates/.github/workflows/generic-dotnet-build.yml@$TAG
     with:
       dotnet_project: myproject
       artifact_name: ilovebacon
