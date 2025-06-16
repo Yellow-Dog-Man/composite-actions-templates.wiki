@@ -28,6 +28,7 @@ See below for available configuration keys. Change `$TAG` at the end of the `use
 | `dotnet_version` | false | `9.0.x` | The version of .NET to use. |
 | `dotnet_project` | true | none | The .NET project to build. |
 | `artifact_name` | true | none | The artifact name to use. |
+| `dotnet_build_path` | false | `**/bin/Release/*.nupkg` | Specifies a path where to find binaries. |
 
 ### Secrets
 
