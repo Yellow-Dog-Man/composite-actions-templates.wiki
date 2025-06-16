@@ -1,4 +1,4 @@
-This page contains the documentation for the Docker Build Push Action template located at `.github/workflows/docker-build.yml`.
+This page contains the documentation for the Docker Build Push Action template located at `.github/workflows/docker-build-push.yml`.
 
 ## Usage
 
