@@ -1,4 +1,4 @@
-This page contains the documentation for the .NET Build Action template located at `.github/workflows/generic-dotnet.yml`.
+This page contains the documentation for the .NET Build Action template located at `.github/workflows/generic-dotnet-build.yml`.
 
 ## Usage
 
