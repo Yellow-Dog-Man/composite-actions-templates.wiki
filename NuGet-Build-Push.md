@@ -31,7 +31,9 @@ See below for available configuration keys. Change `$TAG` at the end of the `use
 
 ### Secrets
 
-This workflow has no secrets.
+| name | description |
+| ---- | ----------- |
+| `NUGET_LOGIN_TOKEN` | A push token to authenticate against the NuGet registry. |
 
 ## History
 
