@@ -13,7 +13,7 @@ on:
 
 jobs:
   call-build-and-push:
-    uses: Yellow-Dog-Man/composite-actions-templates/.github/workflows/docker-build.yml@$TAG
+    uses: Yellow-Dog-Man/composite-actions-templates/.github/workflows/docker-build-push.yml@$TAG
     with:
       image_name: my-org/my-app
       image_tag: ${{ github.sha }}
