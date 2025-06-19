@@ -1,5 +1,7 @@
 This page contains the documentation for the Docker Build Push Action template located at `.github/workflows/docker-build-push.yml`.
 
+A partial version without the `checkout` reference is available at `.github/workflows/docker-build-push-partial.yml`.
+
 ## Usage
 
 To reuse this template in your repository, include the following in an Action file:
@@ -42,3 +44,4 @@ See below for available configuration keys. Change `$TAG` at the end of the `use
 ## History
 
 - Introduced on 2025-06-15 via `main`
+- Introduced partial version on 2025/06/19 via `main` 
