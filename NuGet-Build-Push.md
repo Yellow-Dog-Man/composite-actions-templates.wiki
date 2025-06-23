@@ -5,14 +5,14 @@ This page contains the documentation for the .NET Build Action template located 
 To reuse this template in your repository, include the following in an Action file:
 
 ```yml
-name: Build & Push via Template
+name: NuGet build and push
 
 on:
   push:
     branches: [main]
 
 jobs:
-  call-build-and-push:
+  nuget-build-push:
     uses: Yellow-Dog-Man/composite-actions-templates/.github/workflows/nuget-build-push.yml@$TAG
     with:
       dotnet_project: myproject
