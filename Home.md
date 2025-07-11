@@ -11,6 +11,7 @@ List of currently available Action templates:
 | [Generic .NET Build](Generic-Dotnet-Build) | Allows you to easily build a .NET solution, then have a resulting artifact uploaded to the GitHub artifact registry. |
 | [NuGet Build Push](NuGet-Build-Push) | Allows you to easily build then publish a NuGet package. |
 | [Generic CMake build](CMake-Build) | Allows you to easily build then get artifacts using CMake. |
+| [Generic DotNet Tests](DotNet-Tests) | Allows you to easily test .NET projects. |
 
 ---
 
