@@ -40,3 +40,4 @@ This workflow has no secrets.
 
 - Introduced on 2025-06-16 via `main`
 - Introduced `dotnet_build_args` to template on 2025-07-24 via `main`
+- Introduced `restore` to template on 2025-07-24 via `main`
