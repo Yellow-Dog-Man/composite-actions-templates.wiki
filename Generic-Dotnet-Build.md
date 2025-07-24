@@ -30,6 +30,7 @@ See below for available configuration keys. Change `$TAG` at the end of the `use
 | `artifact_name` | true | none | The artifact name to use. |
 | `dotnet_build_path` | false | `**/bin/Release/*.dll` | Specifies a path where to find binaries. |
 | `dotnet_build_args` | false | none | Additional arguments to pass onto the build command. |
+| `restore` | false | `false` | Allows you to run the `dotnet restore` step. |
 
 ### Secrets
 
