@@ -29,6 +29,7 @@ See below for available configuration keys. Change `$TAG` at the end of the `use
 | `dotnet_project` | true | none | The .NET project to build. |
 | `artifact_name` | true | none | The artifact name to use. |
 | `dotnet_build_path` | false | `**/bin/Release/*.dll` | Specifies a path where to find binaries. |
+| `dotnet_build_args` | false | none | Additional arguments to pass onto the build command. |
 
 ### Secrets
 
@@ -37,3 +38,4 @@ This workflow has no secrets.
 ## History
 
 - Introduced on 2025-06-16 via `main`
+- Introduced `dotnet_build_args` to template on 2025-07-24 via `main`
